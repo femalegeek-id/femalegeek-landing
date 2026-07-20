@@ -1,0 +1,9 @@
+# Redirects for Cloudflare Pages
+# https://developers.cloudflare.com/pages/platform/redirects
+
+# Example redirects (uncomment and modify as needed)
+# /old-page /new-page 301
+# /blog/* /news/:splat 301
+
+# Fallback for SPA (if converting to SPA later)
+# /* /index.html 200
